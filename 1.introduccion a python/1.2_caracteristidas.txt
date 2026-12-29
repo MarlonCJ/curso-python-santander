@@ -1,0 +1,24 @@
+
+
+características
+
+
+Python tiene varias características que lo hacen atractivo tanto para principiantes como para programadores experimentados:
+
+Legibilidad
+Python utiliza una sintaxis clara y sencilla, lo que facilita la lectura y comprensión del código. Utiliza indentación (espacios o tabulaciones) para delimitar bloques de código, lo que promueve un estilo de programación estructurado y legible.
+
+Tipado dinámico
+En Python, no es necesario declarar explícitamente el tipo de datos de las variables. Python infiere automáticamente el tipo de datos en función del valor asignado a una variable, lo que simplifica la escritura de código.
+
+Interpretado
+Python es un lenguaje interpretado, lo que significa que el código se ejecuta línea por línea en tiempo real. Esto permite un ciclo de desarrollo rápido y facilita la depuración del código.
+
+Multiplataforma
+Python se puede ejecutar en diferentes sistemas operativos, como Windows, macOS y Linux, sin necesidad de modificar el código. Esto lo convierte en un lenguaje versátil y portátil.
+
+Amplia biblioteca estándar
+Python viene con una extensa biblioteca estándar que proporciona una gran cantidad de módulos y funciones para realizar diversas tareas, como manipulación de archivos, conexión a bases de datos, procesamiento de texto, entre otros.
+
+Comunidad activa
+Python cuenta con una comunidad de desarrolladores grande y activa que contribuye con bibliotecas, frameworks y herramientas adicionales. Esto significa que encontrarás una gran cantidad de recursos y soporte disponibles.
